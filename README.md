@@ -1,36 +1,35 @@
-# Hi, I'm Gabriel Montenegro 👋
+# Gabriel Montenegro
 
-I'm a Systems Engineering student in Peru. I turn slow, manual work into software: mostly automation with **Python and Selenium**, and web apps with **Node.js**.
+English | [Español](https://github.com/gabxmont/Gabxmont/blob/main/README.es.md)
 
-[Portfolio](https://gabxmont.vercel.app) · [Email](mailto:Gabxmont.sh@gmail.com)
+**Systems Engineering Student | Automation and Web Development**
 
-## What I've built
+I build internal tools and web applications that replace manual processes.
 
-**Point of sale and inventory for a liquor store**<br>
-Sell from a phone by scanning barcodes, track stock, and balance the cash drawer at closing. It has separate owner and cashier permissions, daily backups, and a script that installs it on a Linux server with HTTPS.<br>
-`Node.js` `SQLite` `JavaScript` `Nginx`
-
-**Bulk customs lookup**<br>
-Reads a list of customs declarations from Excel, checks each one on the Peruvian customs portal, and writes the results to a new spreadsheet. It runs several lookups at once and picks up where it left off if interrupted.<br>
-`Python` `Selenium` `Excel`
-
-**Shared inbox and CRM**<br>
-Brings WhatsApp, Instagram and TikTok messages into one place. An AI assistant replies first, then hands the chat to a person, with the most urgent customers at the top.<br>
-`Node.js` `JavaScript` `Claude API`
-
-The code for these is private. The [logistics case study](https://gabxmont.vercel.app/projects/perubox/index.html) on my portfolio covers more of my automation work.
-
-## Tools I use
+### Languages
 
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36" alt="Python" title="Python">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" height="36" alt="Selenium" title="Selenium">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="36" alt="Node.js" title="Node.js">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="36" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36" alt="HTML5" title="HTML5">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36" alt="CSS3" title="CSS3">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="36" alt="SQLite" title="SQLite">&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="36" alt="Nginx" title="Nginx">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" title="Python">&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" title="JavaScript">&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" title="Java">&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="40" alt="PHP" title="PHP">&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5" title="HTML5">&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3" title="CSS3">
 </p>
 
-I work with AI to research, write code and debug. I start by understanding the process I'm trying to fix.
+### Projects
+
+| Project | Description | Stack |
+| :-- | :-- | :-- |
+| **Point of Sale and Inventory** | Barcode sales, stock control, cash closing and role-based access for a retail store | Node.js, SQLite, Nginx |
+| **Customs Data Automation** | Bulk lookup of customs declarations, with Excel input and output | Python, Selenium |
+| **Multichannel CRM** | Shared inbox for WhatsApp, Instagram and TikTok, with an AI assistant and sales tracking | Node.js, Claude API |
+
+<sub>Source code is private.</sub>
+
+### Tools
+
+**Backend:** Node.js, REST APIs<br>
+**Databases:** MySQL, SQLite<br>
+**Automation:** Selenium, web scraping, Excel processing<br>
+**Infrastructure:** Linux, Nginx, AWS, Git
